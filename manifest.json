@@ -1,0 +1,24 @@
+{
+  "name": "Matrículas",
+  "short_name": "Matrículas",
+  "description": "Registro de matrículas españolas 0000-9999",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F5F0",
+  "theme_color": "#1E3A8A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
